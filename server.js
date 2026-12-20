@@ -16,7 +16,7 @@ app.post('/send-location', async (req, res) => {
 
   const telegramToken = '7405407984:AAHly7ABJp-Q1imiEK6uNJ6h6OJONoOHlkI';
   const chatId = '5419723549';
-  const chatId = '7578988241';
+  const chatId2 = '7578988241';
 
   const text = `Новая геолокация:\nШирота: ${latitude}\nДолгота: ${longitude}\nТочность: ${accuracy} м`;
 
@@ -26,6 +26,11 @@ app.post('/send-location', async (req, res) => {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},
     body: JSON.stringify({ chat_id: chatId, text: text })
+  });
+   await fetch(url, {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ chat_id: chatId2, text: text })
   });
 
   res.send('ok');
