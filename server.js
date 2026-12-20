@@ -14,7 +14,7 @@ app.get('/', (req, res) => {
 app.post('/send-location', async (req, res) => {
   const { latitude, longitude, accuracy } = req.body;
 
-  const telegramToken = '7405407984:AAGwudecZWnjOnDAhMpD6mXx-c3Et8TNAVk';
+  const telegramToken = '7405407984:AAHly7ABJp-Q1imiEK6uNJ6h6OJONoOHlkI';
   const chatId = '5419723549';
 
   const text = `Новая геолокация:\nШирота: ${latitude}\nДолгота: ${longitude}\nТочность: ${accuracy} м`;
